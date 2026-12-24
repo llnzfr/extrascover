@@ -1,0 +1,6 @@
+- id: extrascover
+  name: extrascover
+  description: Check that every optional-dependency extra in pyproject.toml is installed by some CI install command.
+  entry: extrascover
+  language: python
+  pass_filenames: false
